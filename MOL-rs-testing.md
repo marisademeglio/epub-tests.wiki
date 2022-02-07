@@ -1,4 +1,4 @@
-MUST statements from the EPUB 3.3 Reading Systems spec
+MUST statements from [EPUB 3.3 Reading Systems](https://w3c.github.io/epub-specs/epub33/rs/#sec-media-overlays)
 
 1. MUST
 
